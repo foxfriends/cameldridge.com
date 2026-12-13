@@ -81,3 +81,45 @@ year = 2025
 name = "Very Chocolatey Sablé"
 description = "Cocoa nibs + freeze dried raspberries"
 image_url = "/images/chocolate-sable.png"
+
+[[cookies]]
+id = "cranberry-pistachio"
+year = 2026
+name = "Brown Butter Slice"
+description = "Cranberry + pistachio + white chocolate"
+image_url = "/images/cranberry-pistachio.png"
+
+[[cookies]]
+id = "evening-in-killaloe"
+year = 2026
+name = "Evening in Killaloe"
+description = "Cinnamon sugar + lemon caramel ripple"
+image_url = "/images/evening-in-killaloe.png"
+
+[[cookies]]
+id = "baci-cookie"
+year = 2026
+name = "Baci Cookies"
+description = "70% dark chocolate + roasted hazelnuts"
+image_url = "/images/baci-cookie.png"
+
+[[cookies]]
+id = "coffee-star-anise-stars"
+year = 2026
+name = "Coffee Star Anise Stars"
+description = "spelt flour + 70% dark chocolate"
+image_url = "/images/coffee-star-anise-stars.png"
+
+[[cookies]]
+id = "plum-cherry-thumbprint"
+year = 2026
+name = "Plum Cherry Thumbprints"
+description = "Almond + black plum + black cherry"
+image_url = "/images/plum-cherry-thumbprints.png"
+
+[[cookies]]
+id = "roasted-sweet-potato"
+year = 2026
+name = "Roasted Sweet Potato"
+description = "Japanese sweet potato + soy sauce caramel"
+image_url = "/images/roasted-sweet-potato.png"

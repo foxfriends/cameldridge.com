@@ -13,7 +13,7 @@ module "cookiealyst" {
   data_dir   = abspath("${path.module}/cookiealyst/load")
   images_dir = abspath("${path.module}/cookiealyst/images")
 
-  active_year = 2025
+  active_year = 2026
 
   networks = [{
     name = docker_network.cookiealyst_ingress.name
